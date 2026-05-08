@@ -2,7 +2,6 @@
 
 Una aplicación moderna y responsiva para los amantes de la coctelería. Permite buscar recetas de bebidas, explorar por categorías y conocer los detalles de preparación de tus cócteles favoritos.
 
-![Vista previa del proyecto](https://via.placeholder.com/800x400?text=Preview+de+Bebidas+App)
 
 ## ✨ Características
 
@@ -17,8 +16,8 @@ Una aplicación moderna y responsiva para los amantes de la coctelería. Permite
 Este proyecto fue construido utilizando:
 
 - **React.js**: Biblioteca principal para la interfaz de usuario.
-- **Context API / Redux**: (Ajustar según uses) Para la gestión del estado global.
-- **Tailwind CSS / Bootstrap**: (Ajustar según uses) Para el diseño y estilos.
+- **Context API / Redux**: Para la gestión del estado global.
+- **Tailwind CSS / Bootstrap**: Para el diseño y estilos.
 - **Axios**: Para peticiones HTTP.
 - **React Router**: Para la navegación entre páginas.
 
