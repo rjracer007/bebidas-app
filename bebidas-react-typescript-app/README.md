@@ -1,27 +1,31 @@
-# React + TypeScript + Vite
+# 🍸 Bebidas App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Una aplicación moderna y responsiva para los amantes de la coctelería. Permite buscar recetas de bebidas, explorar por categorías y conocer los detalles de preparación de tus cócteles favoritos.
 
-Currently, two official plugins are available:
+![Vista previa del proyecto](https://via.placeholder.com/800x400?text=Preview+de+Bebidas+App)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Características
 
-## Expanding the ESLint configuration
+- **Búsqueda Avanzada:** Encuentra bebidas por nombre o por ingredientes.
+- **Filtrado por Categorías:** Explora colecciones de bebidas (Cócteles, Shakes, Bebidas ordinarias, etc.).
+- **Detalles Completos:** Visualiza ingredientes, medidas exactas y pasos de preparación.
+- **Diseño Responsivo:** Optimizado para dispositivos móviles, tablets y escritorio.
+- **Consumo de API:** Integración en tiempo real con [The Cocktail DB](https://www.thecocktaildb.com/api.php).
 
-If you are developing a production application, we recommend updating the configuration to enable type aware lint rules:
+## 🚀 Tecnologías Utilizadas
 
-- Configure the top-level `parserOptions` property like this:
+Este proyecto fue construido utilizando:
 
-```js
-   parserOptions: {
-    ecmaVersion: 'latest',
-    sourceType: 'module',
-    project: ['./tsconfig.json', './tsconfig.node.json'],
-    tsconfigRootDir: __dirname,
-   },
-```
+- **React.js**: Biblioteca principal para la interfaz de usuario.
+- **Context API / Redux**: (Ajustar según uses) Para la gestión del estado global.
+- **Tailwind CSS / Bootstrap**: (Ajustar según uses) Para el diseño y estilos.
+- **Axios**: Para peticiones HTTP.
+- **React Router**: Para la navegación entre páginas.
 
-- Replace `plugin:@typescript-eslint/recommended` to `plugin:@typescript-eslint/recommended-type-checked` or `plugin:@typescript-eslint/strict-type-checked`
-- Optionally add `plugin:@typescript-eslint/stylistic-type-checked`
-- Install [eslint-plugin-react](https://github.com/jsx-eslint/eslint-plugin-react) and add `plugin:react/recommended` & `plugin:react/jsx-runtime` to the `extends` list
+## 🛠️ Instalación y Configuración
+
+Sigue estos pasos para ejecutar el proyecto localmente:
+
+1. **Clona el repositorio:**
+   ```bash
+   git clone [https://github.com/rjracer007/bebidas-app.git](https://github.com/rjracer007/bebidas-app.git)
